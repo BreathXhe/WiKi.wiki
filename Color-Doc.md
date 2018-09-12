@@ -1,4 +1,4 @@
-英文代码	形像颜色	HEX格式	RGB格式
+* 英文代码	形像颜色	HEX格式	RGB格式
 * LightPink	浅粉色	#FFB6C1	255,182,193
 * Pink	粉红	#FFC0CB	255,192,203
 * Crimson	猩红	#DC143C	220,20,60

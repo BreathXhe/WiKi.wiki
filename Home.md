@@ -1,1 +1,1 @@
-This wiki is Common keywords
+This wiki is common keywords

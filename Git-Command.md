@@ -2,8 +2,8 @@
 * git branch -r 只查看远程分支
 * git remote show origin 查看remote地址，远程分支，还有本地分支与之相对应关系等信息
 * git remote prune origin 查看远程仓库已经不存在的分支
-* git checkout - -ours xxx/A.java // 抛弃甲的版本，保留乙的
-* git checkout - -theirs xxx/A.java // 抛弃乙的版本，完全采用甲的
+* git checkout --ours xxx/A.java // 抛弃甲的版本，保留乙的
+* git checkout --theirs xxx/A.java // 抛弃乙的版本，完全采用甲的
 * git log --no-merges --after="00:00:00 2017-4-28" 根据时间查询
 * git log --pretty=oneline --author="hexin" --since="2018-4-15" 根据作者和时间查询
 * git reset --hard develope 将本地release重置成本地develope分支

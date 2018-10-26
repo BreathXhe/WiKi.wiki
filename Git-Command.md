@@ -5,6 +5,7 @@
 * git reset --hard HEAD 将本地release重置成本地最新分支
 * git reset --hard develope 将本地release重置成本地develope分支
 * git reset --hard commitId 回滚到指定commitId版本
+* git reset 撤销add操作
 # State
 * git log --no-merges --after="00:00:00 2017-4-28" 根据时间查询
 * git log --pretty=oneline --author="hexin" --since="2018-4-15" 根据作者和时间查询

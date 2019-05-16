@@ -26,7 +26,7 @@
 * git pull -f origin release 将本地release强制覆盖远端release
 * git push --tags 提交tag
 * git push -f origin master 强行提交到远程仓库<master>
-
+* git push -u origin master 如果当前分支与多个主机存在追踪关系，则可以使用 -u 参数指定一个默认主机，这样后面就可以不加任何参数使用git push
 
 
 

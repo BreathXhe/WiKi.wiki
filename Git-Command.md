@@ -11,7 +11,10 @@
 * git log --pretty=oneline --author="hexin" --since="2018-4-15" 根据作者和时间查询
 * git log --graph --author="chisongqi" --stat 根据作者查询
 * git remote show origin 查看remote地址，远程分支，还有本地分支与之相对应关系等信息
-* git remote prune origin 查看远程仓库已经不存在的分支
+* git remote prune origin 与服务器同步删除本地分支
+* git remote -v 查看远程库信息
+* git remote rm origin 删除关联的origin远程库
+* git remote add origin [originlink] 关联新的origin远程库(需要先删除以关联信息)
 # Common
 * git branch -D branch_name 删除本地分支<branch_name>
 * git branch -a 查看所有本地分支和远程分支
@@ -26,6 +29,7 @@
 * git push --tags 提交tag
 * git push -f origin master 强行提交到远程仓库<master>
 * git push -u origin master 如果当前分支与多个主机存在追踪关系，则可以使用 -u 参数指定一个默认主机，这样后面就可以不加任何参数使用git push
+* git push origin --delete [branchname] 删除远程分支
 
 
 

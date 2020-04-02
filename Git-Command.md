@@ -20,6 +20,7 @@
 * git branch -a 查看所有本地分支和远程分支
 * git branch -r 只查看远程分支
 * git branch --set-upstream release_rights origin/release_rights 关联远程分支<release_rights>
+* git branch -vv 查看分支映射关系
 * git checkout --ours xxx/A.java // 抛弃甲的版本，保留乙的
 * git checkout --theirs xxx/A.java // 抛弃乙的版本，完全采用甲的
 * git checkout ver.1.32 迁出指定tag版本

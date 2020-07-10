@@ -1,6 +1,6 @@
 # Area
 * git clone git@xxx/client.git --progress 操作中刷新状态
-#Current
+# Current
 * git reset --hard origin/release 将远端release强制覆盖本地release
 * git reset --hard HEAD 将本地release重置成本地最新分支
 * git reset --hard develope 将本地release重置成本地develope分支

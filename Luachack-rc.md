@@ -50,4 +50,4 @@
 * 613	Trailing whitespace in a string.（字符串包含尾部空格）
 * 614	Trailing whitespace in a comment.（注释中包含尾部空格）
 * 621	Inconsistent indentation (SPACE followed by TAB).（缩进不一致）
-* 631	Line is too long.（改行过长）
+* 631	Line is too long.（该行过长）
